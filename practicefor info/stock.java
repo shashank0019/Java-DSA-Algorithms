@@ -25,7 +25,7 @@ public class stock
 
     public static void main(String[] args) 
     {
-        int prices[] = {2, 1, 1, 3, 4, 4};
+        int prices[] = {2, 1, 7, 3, 4, 4};
 
         stock obj = new stock();
 

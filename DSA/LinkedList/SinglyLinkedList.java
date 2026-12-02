@@ -64,6 +64,24 @@ public class SinglyLinkedList {
 
     this.count++;
 }
+
+ void insertAtEnd(Node newNode){
+    
+
+    if(this.head == null){
+        this.head = newNode;
+    }else{
+        Node currentNode = this.head;
+
+        while(currentNode.next != null){
+            currentNode = currentNode.next;
+        }
+
+        currentNode.next = newNode;
+    }
+
+    this.count++;
+}
 //insetat position
     void insertAtPostion(int value, int position){
 
@@ -288,6 +306,70 @@ int getMiddleNodeValue(){
         
     }
     return slow.data;
+}
+
+
+Node getNodeStartAndRemoveIt()
+{
+    if(this.head ==null){
+        return null;
+    }
+    Node firstNode=this.head;
+    this.head = this.head.next;
+    this.count--;
+    firstNode.next = null;
+    return firstNode;
+}
+
+
+public  SinglyLinkedList mergeList(SinglyLinkedList firstList,SinglyLinkedList secondList){
+    SinglyLinkedList mergedList = new SinglyLinkedList();
+    if(firstList==null && secondList==null){
+        return null;
+    }
+
+    if(firstList==null){
+        return secondList;
+    }
+
+    if(secondList==null){
+        return firstList;
+    }
+
+    while(firstList.head!=null && secondList.head!=null){
+        if(firstList.head.data<secondList.head.data){
+            Node firstNode= null;
+            firstNode= firstList.getNodeStartAndRemoveIt();
+            mergedList.insertAtEnd(firstNode);
+
+        }else{ 
+            Node firstNode= null;
+            
+            firstNode= secondList.getNodeStartAndRemoveIt();
+            mergedList.insertAtEnd(firstNode);
+
+        }
+    }
+
+
+    SinglyLinkedList unfinshed = null;
+    if(firstList.head!=null){
+        unfinshed = firstList;
+    }else if(secondList.head!=null){
+        unfinshed = secondList;
+    }
+    if(unfinshed!=null){
+        while(unfinshed.head!=null)
+        {
+            Node newnNode= unfinshed.getNodeStartAndRemoveIt();
+            mergedList.insertAtEnd(newnNode);
+        }
+    }
+
+    System.out.println("merged list ");
+    mergedList.printAllNodes();
+    return mergedList;
+
 }
 
 
