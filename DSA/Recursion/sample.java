@@ -89,7 +89,7 @@ public class sample {
 
        
         int re = Stepways(5);
-        System.out.println(" Recursion: " + re);
+        System.out.println("Recursion:" + re);
 
         
         long result = fibonacciMemoization(6);
