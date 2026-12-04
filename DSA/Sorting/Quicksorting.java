@@ -7,9 +7,7 @@ public class Quicksorting {
         int i= l;
         int j=h;
         int pivot = nums[l];
-        if (l >= h) {
-        return;
-        }
+        
         while(i<j)
         {
             while(i<=h && nums[i]<=pivot )
