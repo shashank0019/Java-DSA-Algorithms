@@ -1,4 +1,23 @@
 public class Quicksorting {
+    /*
+ Quick Sort works by selecting the first element as a pivot.
+ Use two pointers, i and j, to rearrange the elements.
+ Move i from left to right until an element greater than the pivot is found.
+ Move j from right to left until an element smaller than or equal to the pivot is found.
+ Swap the elements at i and j if the pointers have not crossed.
+ Place the pivot in its correct sorted position.
+ Then recursively apply Quick Sort to the left and right portions.
+ Repeat until the entire array is sorted.
+
+ Time Complexity:
+ Best Case: O(n log n)
+ Average Case: O(n log n)
+ Worst Case: O(n²)
+
+ Space Complexity:
+ Average Case: O(log n) due to recursion stack.
+ Worst Case: O(n) due to recursion stack.
+*/
 
     public void Quicksss(int[]nums,int l,int h)
     {   if (l >= h) {

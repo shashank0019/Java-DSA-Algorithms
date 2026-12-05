@@ -2,6 +2,24 @@
 import java.util.Arrays;
 
 public class Mergesorting {
+    /*
+ Quick Sort works by selecting one element as a pivot.
+ Rearrange the array so that elements smaller than the pivot
+ are placed on the left side and elements greater than the pivot
+ are placed on the right side.
+ Place the pivot in its correct sorted position.
+ Then recursively apply Quick Sort to the left and right portions.
+ Repeat until the entire array is sorted.
+
+ Time Complexity:
+ Best Case: O(n log n)
+ Average Case: O(n log n)
+ Worst Case: O(n²)
+
+ Space Complexity:
+ Average Case: O(log n) due to recursion stack.
+ Worst Case: O(n) due to recursion stack.
+*/
 
     public static void mergeSort(int[] nums, int low, int high) {
 

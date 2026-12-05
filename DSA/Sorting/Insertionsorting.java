@@ -1,4 +1,19 @@
 class Insertionsorting{
+    /*
+     Insertion Sort works by dividing the array into sorted and unsorted parts.
+     Take the current element as key and compare it with previous elements.
+     If key is smaller, shift the bigger elements one position to the right.
+     Insert the key into its correct position.
+     Repeat until the entire array is sorted.
+
+     Time Complexity:
+     Best Case: O(n)
+     Average Case: O(n²)
+     Worst Case: O(n²)
+
+     Space Complexity: O(1).
+    */
+
     
     public void insertionSort(int[] nums) {
 

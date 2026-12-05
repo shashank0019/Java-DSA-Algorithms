@@ -1,4 +1,4 @@
-package Basicjavaandsomearrayconcept;
+
 public class Addingdifdata 
 {
     public static void main(String[] args)

@@ -10,6 +10,7 @@ public class Binarysearch
         if(num==null ||num.length==0)
         {
             System.out.println("Array is null or empty");
+            return;
         }
 
         
@@ -42,7 +43,7 @@ public class Binarysearch
 
         Binarysearch arr=new Binarysearch();
 
-        arr.search(numbers, 50);
+        arr.search(numbers, 40);
     }
     
 }
