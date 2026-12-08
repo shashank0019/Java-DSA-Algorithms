@@ -1,4 +1,3 @@
-package Basicjavaandsomearrayconcept;
 public class Arraydiffrenttypeinsertion 
 {
     int [] array;

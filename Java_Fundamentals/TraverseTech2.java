@@ -1,4 +1,3 @@
-package Basicjavaandsomearrayconcept;
 public class TraverseTech2 
 {
     void getreverse(int[] num)

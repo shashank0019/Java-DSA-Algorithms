@@ -1,4 +1,3 @@
-package Basicjavaandsomearrayconcept;
 public class InstanceMethods 
 {
 

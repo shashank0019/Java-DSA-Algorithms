@@ -1,4 +1,3 @@
-package Basicjavaandsomearrayconcept;
 //1. Synatx error
 
 /*public class Errors 

@@ -1,4 +1,3 @@
-package Basicjavaandsomearrayconcept;
 class Jvmarchitecture{  //method area
     public static void main(String[] args)
     {

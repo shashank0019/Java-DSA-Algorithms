@@ -1,4 +1,3 @@
-package Basicjavaandsomearrayconcept;
 import java.util.Scanner;
 public class Evenoddinst{
 

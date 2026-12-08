@@ -1,4 +1,3 @@
-package Basicjavaandsomearrayconcept;
 //Static Methods
 public class Methods 
 {

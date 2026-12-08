@@ -1,4 +1,3 @@
-package Basicjavaandsomearrayconcept;
 public class Compoundassigment 
 {
     public static void main(String[] args)

@@ -1,4 +1,3 @@
-package Basicjavaandsomearrayconcept;
 public class OriginalarrayChanges 
 {
     static void printArray(int[] arr)

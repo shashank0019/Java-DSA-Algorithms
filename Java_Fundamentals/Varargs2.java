@@ -1,4 +1,3 @@
-package Basicjavaandsomearrayconcept;
 // Passing diffrent data types seperatly using varargs
 public class Varargs2 
 {

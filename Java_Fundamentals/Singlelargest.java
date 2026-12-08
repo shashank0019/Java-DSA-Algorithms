@@ -1,4 +1,3 @@
-package Basicjavaandsomearrayconcept;
 public class Singlelargest 
 {
     public static int getlargest(int[] a)

@@ -1,4 +1,3 @@
-package Basicjavaandsomearrayconcept;
 public class Rec1 
 {
     public static void fun(int n)

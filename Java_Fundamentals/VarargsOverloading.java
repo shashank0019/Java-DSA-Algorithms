@@ -1,4 +1,3 @@
-package Basicjavaandsomearrayconcept;
 public class VarargsOverloading 
 {
     public static void show(int ...x)

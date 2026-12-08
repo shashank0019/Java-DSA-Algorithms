@@ -1,4 +1,3 @@
-package Basicjavaandsomearrayconcept;
 public class MultiplicationProblem 
 {
     public static void main(String[] args)

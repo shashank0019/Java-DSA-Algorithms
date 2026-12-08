@@ -1,4 +1,3 @@
-package Basicjavaandsomearrayconcept;
 public class TypecastVsTypepromotion 
 {
     public static void main(String[] args)

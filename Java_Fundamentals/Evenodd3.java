@@ -1,4 +1,3 @@
-package Basicjavaandsomearrayconcept;
 import java.util.Scanner;
 public class Evenodd3 {
     public static boolean iseven(int a)

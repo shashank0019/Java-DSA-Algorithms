@@ -1,4 +1,3 @@
-package Basicjavaandsomearrayconcept;
 public class IntDivVsfloatdiv 
 {
     public static void main(String[] args)

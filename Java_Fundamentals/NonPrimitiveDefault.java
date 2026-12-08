@@ -1,4 +1,3 @@
-package Basicjavaandsomearrayconcept;
 //instance non-primitive
 /*class Student// reference type created
 {

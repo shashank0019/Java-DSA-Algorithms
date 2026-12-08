@@ -1,4 +1,3 @@
-package Basicjavaandsomearrayconcept;
 public class InccreDec 
 {
     public static void main(String[] args)

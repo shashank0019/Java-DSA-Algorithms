@@ -1,4 +1,3 @@
-package Basicjavaandsomearrayconcept;
 public class BitwiseOperators 
 {
     public static void main(String[] args)

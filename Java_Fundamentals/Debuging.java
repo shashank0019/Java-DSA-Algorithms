@@ -1,4 +1,3 @@
-package Basicjavaandsomearrayconcept;
 public class Debuging {
 
     public static int  addition(int n1, int n2)

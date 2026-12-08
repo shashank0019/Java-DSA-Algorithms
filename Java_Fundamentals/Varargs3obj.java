@@ -1,4 +1,3 @@
-package Basicjavaandsomearrayconcept;
 // pass diff data types together using object
 public class Varargs3obj 
 {

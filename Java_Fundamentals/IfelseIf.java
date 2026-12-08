@@ -1,4 +1,3 @@
-package Basicjavaandsomearrayconcept;
 public class IfelseIf 
 {
     public static void main(String[] args)

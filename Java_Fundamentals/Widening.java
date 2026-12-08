@@ -1,4 +1,3 @@
-package Basicjavaandsomearrayconcept;
 public class Widening 
 {
     public static void main(String[] args)

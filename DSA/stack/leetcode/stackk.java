@@ -1,5 +1,5 @@
 
-package stack.leetcode;
+
 
 import java.util.Stack;
 
@@ -11,7 +11,7 @@ public class stackk {
 
         char[] ch = s.toCharArray();
 
-        for (char num : ch) {
+        for (char num:ch) {
 
             if (num == '(' || num == '{' || num == '[') {
 
@@ -41,7 +41,7 @@ public class stackk {
 
         stackk obj = new stackk();
 
-        String s = "{[]}";
+        String s = "({[]})";
 
         System.out.println(obj.isValid(s));
     }

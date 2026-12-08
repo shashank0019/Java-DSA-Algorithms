@@ -1,4 +1,3 @@
-package Basicjavaandsomearrayconcept;
 public class Twopointer 
 {
     void twopointeratend(int[] num)

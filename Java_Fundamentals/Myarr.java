@@ -1,4 +1,3 @@
-package Basicjavaandsomearrayconcept;
 public class Myarr 
 {
     //Method - 1 : Print all elements --> Traversing an array
