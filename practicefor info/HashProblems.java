@@ -3,7 +3,7 @@ import java.util.HashSet;
 
 public class HashProblems {
 
-    //majority element means
+    //majority element means first we need to find frequency then we can do check if length/2 is lesser than frequency of any number then we can say it is majority
     public static void majorityEekment(int[] arr){
         HashMap<Integer, Integer> h = new HashMap<>();
         for(int num: arr){
@@ -85,7 +85,7 @@ public class HashProblems {
     System.out.println("Subarray count: " + count);
 }
     public static void main(String[] args) {
-        int[] arr ={5,3,3,2,1,3,2,2,6,2,2};
+        int[] arr ={5,3,3,2,1,3,2,2,6,2,2,2};
         int [] num={4,2,6,1,5,3,100};
         majorityEekment(arr);
         LongConsecutivesequences(num);
@@ -95,3 +95,4 @@ public class HashProblems {
     }
     
 }
+                    

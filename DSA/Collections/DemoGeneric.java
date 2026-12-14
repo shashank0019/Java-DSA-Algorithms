@@ -1,4 +1,4 @@
-package DSA.Collections;
+
 
 public abstract class DemoGeneric {
 

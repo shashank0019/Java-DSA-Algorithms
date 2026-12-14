@@ -10,6 +10,24 @@ public class Frequency {
         }
         System.out.println(h);
     }
+    public static void Frequencycounttt(int [] k){
+        HashMap<Integer,Integer> h = new HashMap<>();
+
+        for(int num:k){
+            if(h.containsKey(num)){
+                int current = h.get(num);
+                current++;
+                h.put(num, current);
+
+            }else{
+                h.put(num,1);
+            }
+        }
+        System.out.println("new frequency count"+h);
+    }
+
+
+
 
     public static void FindDuplicate(int [] k){
         HashMap<Integer,Integer> h = new HashMap<>();
@@ -106,6 +124,7 @@ public static void EqualArrayscount(int [] k, int[] n){
         int[] arr ={10,20,30,40,10,20};
         String s ="aabbcdde";
         Frequencycount(arr);
+        Frequencycounttt(arr);
         FindDuplicate(arr);
         Nonrep(s);
         int[] nums={2,9,7,8};

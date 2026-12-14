@@ -1,4 +1,4 @@
-package DSA.Collections;
+
 
 public class pairGeneric {
     public static void main(String[] args) {

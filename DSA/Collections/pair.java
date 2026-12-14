@@ -1,4 +1,4 @@
-package DSA.Collections;
+
 
 public class pair<K,V> {
     private  K key;
